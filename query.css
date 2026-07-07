@@ -1,0 +1,13 @@
+@media (max-width: 600px) {
+
+  /* header */
+  nav {
+    justify-content: center;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+
+}
