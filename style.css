@@ -25,6 +25,10 @@
 
 
 /* General */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--bg);
   color: var(--text-main);
@@ -131,4 +135,323 @@ nav {
   /* Zaoblené rohy */
   font-weight: 700;
   /* Tučné písmo */
+}
+
+
+/********************
+     Hero section
+*********************/
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(#000000a5, var(--bg)),
+    url(img/bg.avif);
+
+  background-repeat: no-repeat;
+  /* Bez opakování pozadí */
+  background-size: cover;
+  /* Vyplní celý prvek obrázkem */
+  background-position: center;
+  /* Zarovnání na střed */
+  background-attachment: fixed;
+  /* Pevné pozadí při scrollu */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 8vw, 5rem);
+  /* Responsivní velikost písma */
+  line-height: 1.1;
+  /* Výška řádku */
+  margin-bottom: 24px;
+  /* Spodní odsazení */
+}
+
+.text-gradient {
+  /* Přechod barev */
+  background:
+    linear-gradient(to right, var(--accent-1), var(--accent-2));
+  -webkit-background-clip: text;
+  /* Ořízne pozadí do tvaru textu */
+  -webkit-text-fill-color: transparent;
+  /* Text zprůhlední */
+}
+
+.hero p {
+  font-size: 1.25rem;
+  /* Velikost textu */
+  color: var(--text-dim);
+  /* Barva textu */
+  margin-bottom: 40px;
+  /* Spodní odsazení */
+  max-width: 600px;
+  /* Maximální šířka */
+}
+
+.btn {
+  padding: 16px 32px;
+  /* Vnitřní odsazení */
+  border-radius: 12px;
+  /* Zaoblení rohů */
+  font-weight: 600;
+  /* Tloušťka písma */
+  text-decoration: none;
+  /* Bez podtržení */
+}
+
+.btn-primary {
+  background: var(--accent-1);
+  /* Pozadí tlačítka */
+  color: var(--bg);
+  /* Barva textu */
+  transition: var(--transition);
+  /* Plynulý přechod */
+}
+
+
+.btn-primary:hover {
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+  /* Stín při hoveru */
+}
+
+.btn-outline {
+  border: 1px solid var(--glass-border);
+  /* Ohraničení */
+  color: var(--text-main);
+  /* Barva textu */
+  background: rgba(0, 0, 0, 0.078);
+  /* Poloprůhledné pozadí */
+  transition: var(--transition);
+  /* Plynulý přechod */
+}
+
+
+.btn-outline:hover {
+  box-shadow: 0 10px 25px rgba(248, 250, 252, 0.409);
+  /* Stín při hoveru */
+}
+
+
+
+/* Cards section */
+.card-box {
+  padding: 15px;
+  /* Vnitřní odsazení */
+  display: flex;
+  /* Flexbox rozložení */
+  justify-content: center;
+  /* Zarovnání na střed */
+  column-gap: 20px;
+  /* Mezery mezi sloupci */
+}
+
+/* One card */
+.card {
+  width: 350px;
+  /* Šířka karty */
+  background: var(--card-bg);
+  /* Pozadí karty */
+
+  border: 0.5px solid var(--glass-border);
+  /* Tenký okraj */
+  border-radius: 15px;
+  /* Zaoblené rohy */
+
+  overflow: hidden;
+
+  transition: var(--transition);
+  /* Plynulá animace */
+}
+
+.card:hover {
+  transform: translateY(-30px);
+  /* Posun nahoru při hoveru */
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  /* Šířka obrázku podle rodiče */
+  height: 260px;
+  /* Pevná výška obrázku */
+  border-radius: 15px;
+  /* Zaoblené rohy */
+  transition: var(--transition);
+  /* Plynulá animace */
+}
+
+
+.card-img-wrapper img:hover {
+  transform: scale(1.1);
+  /* Zvětšení při hoveru */
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-tag {
+  font-size: 0.7rem;
+  /* Malá velikost textu */
+  font-weight: 800;
+  /* Velmi tučné písmo */
+  text-transform: uppercase;
+  /* Velká písmena */
+  margin-bottom: 16px;
+  /* Spodní odsazení */
+  display: inline-block;
+  /* Chová se jako blok v řádku */
+  background: rgba(59, 130, 246, 0.1);
+  /* Jemné pozadí */
+  padding: 4px 12px;
+  /* Vnitřní odsazení */
+  border-radius: 100px;
+  /* Zaoblení rohů */
+}
+
+.tag1 {
+  color: var(--primary);
+}
+
+
+.tag2 {
+  color: var(--secondary);
+}
+
+
+.tag3 {
+  color: rgb(6, 182, 212);
+}
+
+.card-content h3 {
+  font-size: 1.5rem;
+  /* Velikost nadpisu */
+  margin-bottom: .8rem;
+  /* Spodní mezera */
+}
+
+
+.card-content p {
+  color: var(--text-dim);
+  /* Barva textu */
+  margin-bottom: .8rem;
+  /* Spodní mezera */
+}
+
+
+.link-more {
+  color: var(--primary);
+  /* Barva odkazu */
+  text-decoration: none;
+  /* Bez podtržení */
+}
+
+.cards p {
+  font-size: 1rem;
+  /* Velikost nadpisu */
+  margin-top: 10px;
+  /* Horní odsazení */
+  margin-bottom: 20px;
+  /* Spodní odsazení */
+  text-align: center;
+  /* Zarovnání na střed */
+}
+
+
+/***************************
+     Photo gallery section
+*****************************/
+.photos img {
+  width: 250px;
+}
+
+.photo-gallery {
+  display: flex;
+  /* Flexbox rozložení */
+  flex-direction: column;
+  /* Prvky pod sebou */
+  align-items: center;
+  /* Zarovnání na střed */
+  row-gap: 10px;
+  /* Mezera mezi řádky */
+
+
+  margin-bottom: 70px;
+  /* Spodní okraj */
+  margin-top: 40px;
+  /* Horní okraj */
+}
+
+.gallery-title h1,
+.cards h1 {
+  font-size: 3rem;
+  /* Velikost nadpisu */
+  margin-top: 90px;
+  /* Horní odsazení */
+  margin-bottom: 40px;
+  /* Spodní odsazení */
+  text-align: center;
+  /* Zarovnání na střed */
+}
+
+.photos {
+  width: 50%;
+  /* Šířka kontejneru */
+  display: flex;
+  /* Flexbox rozložení */
+  justify-content: center;
+  /* Zarovnání na střed */
+  flex-wrap: wrap;
+  /* Zalomení prvků */
+  gap: 20px;
+  /* Mezery mezi prvky */
+}
+
+.photos img {
+  width: 250px;
+  transition: var(--transition);
+}
+
+
+.photos img:hover {
+  transform: scale(1.1) rotate(5deg);
+
+
+}
+
+/**********************
+        Footer
+***********************/
+footer {
+  width: 80%;
+  /* Šířka patičky */
+  padding: 40px 0px;
+  /* Vnitřní odsazení */
+  margin: 0 auto;
+  /* Vycentrování */
+  display: flex;
+  /* Flexbox rozložení */
+  flex-direction: row;
+  /* Prvky vedle sebe */
+  justify-content: space-around;
+  /* Rovnoměrné rozložení */
+  border-top: 1px solid var(--glass-border);
+  /* Horní oddělovač */
+}
+
+
+.socials a {
+  text-decoration: none;
+  /* Bez podtržení */
+  color: var(--primary);
+  /* Barva odkazu */
+  font-size: 1.3rem;
+  /* Velikost ikony/textu */
+  padding-left: 10px;
+  /* Levé odsazení */
 }

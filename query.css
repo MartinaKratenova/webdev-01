@@ -9,5 +9,61 @@
     display: none;
   }
 
+}
+
+@media (max-width: 650px) {
+
+
+  /* hero section */
+  .hero-box {
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 350px) {
+
+  /* hero section */
+  .btn-primary {
+    margin-bottom: 0.5rem;
+  }
+
+  /* cards section */
+  .card {
+    width: 290px;
+  }
+
+}
+
+@media (max-width: 1000px) {
+
+  /* cards section */
+  .card-box {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 1.2rem;
+  }
+
+  .card {
+    margin-left: 0.6rem;
+    margin-right: 0.6rem;
+  }
+}
+
+
+@media (max-width: 860px) {
+
+  /*footer*/
+  footer {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 1rem;
+  }
+
+  footer p {
+    text-align: center;
+  }
+
+
 
 }
